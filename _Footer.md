@@ -3,4 +3,3 @@
 ![](https://dl.dropboxusercontent.com/u/75483211/data/images/manual.gif)
 ![](https://dl.dropboxusercontent.com/u/75483211/data/interface/btot.jpg)
 ![](https://dl.dropboxusercontent.com/u/75483211/data/interface/contin.jpg)
-![](https://dl.dropboxusercontent.com/u/75483211/data/interface/timer.avi)
