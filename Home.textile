@@ -1,10 +1,1 @@
 !https://dl.dropboxusercontent.com/u/75483211/Channel%20Kit/Clipart%20Library/paymentchain/paychain.gif!:https://dl.dropboxusercontent.com/u/75483211/Channel%20Kit/UDS%20International.htm
-@<!-- BEGIN Podio web form -->
-<script src="https://podio.com/webforms/13089696/891339.js"></script>
-<script type="text/javascript">
-  _podioWebForm.render("891339")
-</script>
-  <div class="podio-webform-container">
-  A webform by <a href="https://company.podio.com/crm-software" class="podio-webform-inner">Podio</a>
-  </div>
-<!-- END Podio web form -->@
